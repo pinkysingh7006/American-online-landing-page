@@ -14,7 +14,7 @@ export default function TopBar() {
               width={180}
               height={60}
               className="w-[180px] h-auto"
-              priority
+              
             />
           </div>
 

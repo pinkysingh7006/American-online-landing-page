@@ -1,5 +1,7 @@
 "use client";
 
+import Image from "next/image";
+
 const videos = [
   {
     title: "Parent From Dominican Republic",
@@ -103,10 +105,12 @@ export default function ParentReviews() {
                 className="group"
               >
                 <div className="relative overflow-hidden rounded-xl border border-gray-200 shadow">
-
-                  <img
+                  <Image
                     src={`https://img.youtube.com/vi/${id}/hqdefault.jpg`}
                     alt={video.title}
+                    width={640}
+                    height={360}
+                    loading="lazy"
                     className="w-full h-[180px] object-cover transition duration-300 group-hover:scale-105"
                   />
 
